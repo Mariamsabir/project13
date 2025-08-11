@@ -6,46 +6,7 @@
 }
 /* navbar start */
 
-header{
-     display: flex;
-    flex-direction: row;
-    /* padding: 18px; */
-    align-items: center;
-    height: 150px;
-    column-gap:  300px;
-     background-color: black;
-/* padding-top: -30px; */
-}
-.img-1{
-    align-self: flex-end;
-    color: aliceblue;
-    padding-left: 90px;
-}
-li{
-    display: inline-flex;
-/* flex-basis: 500px; */
-padding-left: 20px;
-/* padding-top: 50px; */
-font-size: 20px;
-cursor: pointer;
 
-
-}
-.geta{
- border: 1px solid white;
-    border-radius: 20px;
-    padding: 15px;
-   
-}
-.order{
-    border:none;
-border-radius: 20px;
-padding: 15px;
-
-background-color: red;
-
-
-}
 /* navbar end */
 
 /* first layout start */
@@ -502,11 +463,113 @@ cursor: pointer;
 }
 /* footer end */
 
+
+
+
+
+
+
+
+header{
+     display: flex;
+    /* flex-direction: row; */
+    /* padding: 18px; */
+    align-items: center;
+    height: 150px;
+    column-gap:  300px;
+     background-color: black;
+/* padding-top: -30px; */
+}
+.img-1{
+    /* align-self: flex-end; */
+    color: aliceblue;
+    padding-left: 90px;
+}
+li{
+    display: inline-block;
+/* flex-basis: 500px; */
+padding-left: 20px;
+/* padding-top: 50px; */
+font-size: 20px;
+cursor: pointer;
+align-self: flex-end;
+
+}
+.geta{
+ border: 1px solid white;
+    border-radius: 20px;
+    padding: 15px;
+   
+}
+.order{
+    border:none;
+border-radius: 20px;
+padding: 15px;
+
+background-color: red;
+
+
+}
 /* media query start */
+@media only screen and (max-width:1200px){
+header{
+    column-gap: 2px;
+}
+    .navbar-li{
+padding-top: 10px;
+}
+.img-1{
+    width: 200px;
+}
+.img-2{
+    padding-top: 50px;
+
+}
+
+}
+@media only screen and (max-width:1024px){
+header{
+    column-gap: 1px;
+}
 
 
 
+    li{
 
+}
+.img-1{
+    width: 100px;
+}
+
+
+}
+@media only screen and (max-width:768px){
+header{
+    column-gap: 1px;
+}
+    .navbar-li{
+padding-top: -20px;
+}
+    li{
+
+}
+.img-1{
+    width: 100px;
+    /* padding-left: 6px; */
+}
+
+
+}
+@media only screen and (max-width:480px){
+li{
+
+}
+.img-1{
+    width: 50px;
+}
+
+
+}
 
 
 
